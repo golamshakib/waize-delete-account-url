@@ -8,7 +8,7 @@ export default function ContactUs() {
         If you need any assistance, please contact our support team:
       </p>
       <a
-        href="mailto:promotion-agents@afcomz-info.uk"
+        href="mailto:waize@tech-center.com"
         className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-500 hover:to-blue-600 rounded-lg font-semibold transition-all transform hover:scale-105 active:scale-95"
       >
         <svg
@@ -24,7 +24,7 @@ export default function ContactUs() {
             d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
           />
         </svg>
-        promotion-agents@afcomz-info.uk
+        waize@tech-center.com
       </a>
     </div>
   );
