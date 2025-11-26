@@ -23,7 +23,7 @@ export default function Instruction() {
           </span>
           <span className="text-base text-slate-200 pt-1">
             <span className="font-semibold text-white">
-              Open the app and go to the Settings section.
+              Open the app and go to the Profile section.
             </span>
           </span>
         </li>

@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Afcomz",
-  description: "Afcomz Account Management",
+  title: "Waize",
+  description: "Waize Account Management",
 };
 
 export default function RootLayout({
